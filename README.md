@@ -14,6 +14,7 @@ This toolkit is informed by 15+ years of recruiting experience and leadership ac
 
 | Workflow | Recruiting problem | Output |
 |---|---|---|
+| [AI Candidate Feedback Drafting Kit](prompts/candidate-feedback-drafting-kit.md) | Approved interview feedback needs to be specific and useful | Shareability check, candidate-facing draft, and recruiter review checklist |
 | [AI Search Criteria Change Tracker](prompts/search-criteria-change-tracker.md) | Search requirements change after recruiting starts | Change register, approval queue, and recruiting-material update checklist |
 | [AI Offer Handoff Brief](prompts/offer-handoff-brief.md) | Recruiters need to verify approvals before an offer conversation | Approval checklist, unresolved dependencies, and a human-reviewed handoff brief |
 | [AI Interview Schedule Recovery Planner](prompts/interview-schedule-recovery-planner.md) | A disrupted interview needs a replacement without losing required coverage | Recovery options, confirmation checklist, and recruiter-reviewed candidate note |
